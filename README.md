@@ -6,6 +6,8 @@ Jeden serwis Render (Docker, darmowy plan) z dwoma serwerami MCP. W kontenerze d
 - Intervals MCP (Python, `127.0.0.1:8001`),
 - Fitatu MCP (Node, `127.0.0.1:8002`).
 
+Caddy rusza dopiero, gdy oba serwery MCP przyjmuja polaczenia (najdluzej po 60 s, zmienna `START_TIMEOUT`).
+
 Jesli ktorykolwiek proces padnie, `start.sh` konczy caly kontener i Render go uruchamia ponownie.
 
 ## Sciezki
