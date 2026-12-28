@@ -13,7 +13,7 @@ RUN python -m venv /opt/venv && /opt/venv/bin/pip install --no-cache-dir /src
 
 # --- Fitatu (Node): build vite + tylko zaleznosci produkcyjne ---
 FROM node:22-slim AS fitatu-build
-ARG FITATU_REF=ced4ad3fd870b8f08cf268760f80d6460c9b0a05
+ARG FITATU_REF=1ebc91a2b457a172f700a1991a5e7e5663da0e79
 RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 RUN git clone https://github.com/Pablit0x/fitatu-mcp-unofficial.git /src \
